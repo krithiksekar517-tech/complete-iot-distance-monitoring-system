@@ -6,13 +6,13 @@ I also worked on handling Wi-Fi disconnections. When the connection is lost, the
 
 Components Used :
 
-ESP32 DevKit V1
+1)ESP32 DevKit V1
 
-HC-SR04 ultrasonic sensor
+2)HC-SR04 ultrasonic sensor
 
-Breadboard and jumper wires
+3)Breadboard and jumper wires
 
-USB cable for power.
+4)USB cable for power.
 
 How the Project Works :
 
@@ -30,15 +30,15 @@ Once Wi-Fi reconnects, the stored readings are uploaded.
 
 Features :
 
-Distance measurement
+1)Distance measurement
 
-Wi-Fi connectivity
+2)Wi-Fi connectivity
 
-ThingSpeak dashboard
+3)ThingSpeak dashboard
 
-Automatic Wi-Fi reconnection
+4)Automatic Wi-Fi reconnection
 
-Offline reading storage.
+5)Offline reading storage.
 
 Power and Reliability :
 
@@ -62,24 +62,24 @@ system-diagram – Project architecture diagram.
 
 How to Run :
 
-Open the code in Arduino IDE or Wokwi.
+1)Open the code in Arduino IDE or Wokwi.
 
-Connect the HC-SR04 sensor to the ESP32.
+2)Connect the HC-SR04 sensor to the ESP32.
 
-Add your Wi-Fi details and ThingSpeak API key privately.
+3)Add your Wi-Fi details and ThingSpeak API key privately.
 
-Upload and run the code.
+4)Upload and run the code.
 
-Open the ThingSpeak channel to see the distance readings.
+5)Open the ThingSpeak channel to see the distance readings.
 
 Tools Used :
 
-Arduino C++
+1)Arduino C++
 
-ESP32
+2)ESP32
 
-ThingSpeak
+3)ThingSpeak
 
-Wokwi
+4)Wokwi
 
-GitHub.
+5)GitHub.
