@@ -14,18 +14,20 @@
 
 #include <WiFi.h>
 #include <HTTPClient.h>
+#include "secrets.h"
 
 // Sensor pin configuration
 #define TRIG_PIN 5
 #define ECHO_PIN 18
 
 // Wi-Fi credentials
-const char* ssid = "Wokwi-GUEST";
-const char* password = "";
+
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
 // ThingSpeak configuration
 // Add your new Write API key privately before running.
-const char* apiKey = "YOUR_THINGSPEAK_WRITE_API_KEY";
+const char* apiKey = THINGSPEAK_API_KEY;
 const char* server = "http://api.thingspeak.com/update";
 
 // Timing configuration
