@@ -89,3 +89,9 @@ ThingSpeak Dashboard :
 The distance readings are uploaded to ThingSpeak and can be viewed here:
 
 https://thingspeak.mathworks.com/channels/3618373
+
+Hardware Demonstration :
+
+The video below shows the project running on the actual hardware.
+
+Watch Hardware Demonstration
