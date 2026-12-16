@@ -83,3 +83,9 @@ Tools Used :
 4) Wokwi
 
 5) GitHub.
+   
+ThingSpeak Dashboard :
+
+The distance readings are uploaded to ThingSpeak and can be viewed here:
+
+https://thingspeak.mathworks.com/channels/3618373
