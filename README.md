@@ -90,8 +90,8 @@ The distance readings are uploaded to ThingSpeak and can be viewed here:
 
 https://thingspeak.mathworks.com/channels/3618373
 
-Hardware Demonstration :
+Hardware Demonstration
 
 The video below shows the project running on the actual hardware.
 
-Watch Hardware Demonstration
+[Watch Hardware Demonstration](https://drive.google.com/file/d/1dMMZZAj4HAJAF0ybNPLzitkGeidNwrb5/view?usp=sharing)
